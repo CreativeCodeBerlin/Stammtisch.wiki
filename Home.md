@@ -1,37 +1,49 @@
 # Creative coding around the world
 
+## Amsterdam
+
+* https://www.meetup.com/Creative-Coding-Amsterdam/
+
+## Barcelona
+
+* https://www.meetup.com/Creative-Coding-Barcelona/
+
 ## Berlin
 
 * https://www.meetup.com/creativecodeberlin/
 * https://twitter.com/CreativeCodeBLN
 
-## Taipei
-
-* https://www.meetup.com/Creative-Coding-Taipei/
-
-## NYC
-
-* https://www.meetup.com/Creative-Coding-NYC/
-
 ## Cairo
 
 * https://www.facebook.com/creativecodingcairo/
-
-## Oslo
-
-* https://www.meetup.com/CreativeCodingOSL/
-
-## Utrech
-
-* https://www.meetup.com/Creative-Coding-Utrecht/
 
 ## London
 
 * https://www.meetup.com/Algorithmic-Art/
 
+## NYC
+
+* https://www.meetup.com/Creative-Coding-NYC/
+
+## Oslo
+
+* https://www.meetup.com/CreativeCodingOSL/
+
+## Singapore
+
+* https://www.meetup.com/Singapore-Creative-Coding-Meetup/
+
 ## Sydney
 
 * https://www.meetup.com/Sydney-Interactive-Arts-Meetup/
+
+## Taipei
+
+* https://www.meetup.com/Creative-Coding-Taipei/
+
+## Utrech
+
+* https://www.meetup.com/Creative-Coding-Utrecht/
 
 ## Other?
 
