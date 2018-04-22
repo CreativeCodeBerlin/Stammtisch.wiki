@@ -21,4 +21,19 @@
 
 * https://www.meetup.com/CreativeCodingOSL/
 
-Add your own here (or improve any of the above)
+## Utrech
+
+* https://www.meetup.com/Creative-Coding-Utrecht/
+
+## London
+
+* https://www.meetup.com/Algorithmic-Art/
+
+## Sydney
+
+* https://www.meetup.com/Sydney-Interactive-Arts-Meetup/
+
+## Other?
+
+* Maybe here: https://www.meetup.com/topics/creative-coding/all/
+* Add your own or improve any of the above
